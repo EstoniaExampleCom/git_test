@@ -1,0 +1,17 @@
+git global user.name "Estonia"
+git global user.email "Estonia@example.com"
+git global user.name		//查看用户名和邮箱
+git global user.email	
+git status			//查看文件状态
+git init			//初始化本地仓库
+git add .			//加载文件到暂存区
+git commit -m 'Description'	//提交文件并添加描述
+git log				//查看提交日志	
+git-log				//查看提交日志
+git reset --hard commitID	//回退到之前版本
+git reflog 			//查看日志记录
+touch .gitignore		//保存git忽略提交的文件
+git branch			//查看分支
+git branch Admin01		//创建Admin01的分支
+git checkout master		//切换分支
+git checkout -b Admin02		//创建并切换到分支
