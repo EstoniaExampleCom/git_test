@@ -16,5 +16,6 @@ git branch Admin01		//创建Admin01的分支
 git checkout master		//切换分支
 git checkout -b Admin02		//创建并切换到分支
 git merge admin01		//合并admin01分支到master
+				//合并分支出现冲突，需要手动修改冲突文件
 git branch -d admin02		//删除admin02分支
 git branch -D admin02 		//强制删除admin02分支
