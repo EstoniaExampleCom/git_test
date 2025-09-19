@@ -19,3 +19,9 @@ git merge admin01		//合并admin01分支到master
 				//合并分支出现冲突，需要手动修改冲突文件
 git branch -d admin02		//删除admin02分支
 git branch -D admin02 		//强制删除admin02分支
+//远程连接git仓库
+ssh-keygen -t rsa		//生成ssh公钥
+cat ~/.ssh/id_rsa.pub		//获取公钥
+ssh -T git@gitee.com		//验证公钥添加成功
+
+
