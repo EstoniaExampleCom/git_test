@@ -15,3 +15,4 @@ git branch			//查看分支
 git branch Admin01		//创建Admin01的分支
 git checkout master		//切换分支
 git checkout -b Admin02		//创建并切换到分支
+git merge admin01		//合并admin01分支到master
