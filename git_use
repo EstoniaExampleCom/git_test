@@ -34,4 +34,5 @@ git push origin master(:master) //推送到远端仓库
 git branch -vv			//显示分支的绑定关系
 
 //将本地分支与远端分支绑定
-git push --set-upstream origin master:master 
+git push --set-upstream origin master:master
+git clone <仓库路径> [本地目录]	//将远端仓库来到而本地
